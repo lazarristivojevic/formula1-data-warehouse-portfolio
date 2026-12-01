@@ -10,6 +10,17 @@ F1DB (2015–2025) + OpenF1 (2023–2025) → Oracle OLTP → Pentaho ETL → Or
 
 The original project covers 11 seasons and 233 races, with 14 source tables, 7 dimensions and 5 fact tables. The lap fact contains 77,373 records.
 
+
+```mermaid
+flowchart LR
+ A[F1DB] --> C[Oracle OLTP]
+ B[OpenF1] --> C
+ C --> D[Pentaho ETL]
+ D --> E[Oracle DW]
+ E --> F[SQL analytics]
+ E --> G[Pentaho reports]
+```
+
 ## Implementation
 
 - Oracle SQL scripts for source tables, dimensional modelling and analytical queries.
