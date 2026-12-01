@@ -28,11 +28,35 @@ flowchart LR
 - Rangiranje, LAG, kumulativne sume i materijalizovani pogled po vozaču i sezoni.
 - Analize bodova, trajanja pit-stopova i upotrebe smeša guma.
 
+## Vizuelni prikazi
+
+### Modeli baze
+
+![OLTP model](images/oltp-model.png)
+
+![DW model](images/warehouse-model.jpg)
+
+### ETL transformacije
+
+![Dimenzija godine](images/etl-year.png)
+
+![Pit-stopovi](images/etl-pit-stops.png)
+
+### Analitički rezultati
+
+![SQL rangiranje](images/sql-rank.png)
+
+![Kumulativni bodovi](images/championship-points.png)
+
+![Trajanje pit-stopova](images/pit-stop-duration.png)
+
+![Smeše guma](images/tyre-compounds.png)
+
 ## Pokretanje
 
 Potrebni su Oracle Database, SQL Developer, Pentaho Data Integration i Oracle JDBC drajver. Pregledati SQL skripte pre izvršavanja u sopstvenoj šemi. Podesiti sopstvenu konekciju i posebno pribaviti izvorne podatke. Učitati dimenzije pre činjenica.
 
-Javna verzija ne sadrži originalne skupove podataka, izveštaje i slike do završetka provere. Nije automatski instalater niti je testirana na aktivnoj bazi.
+Javna verzija ne sadrži originalne skupove podataka i izvršne Pentaho izveštaje. Nije automatski instalater niti je testirana na aktivnoj bazi.
 
 ## Izvori
 
