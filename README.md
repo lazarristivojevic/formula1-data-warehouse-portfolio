@@ -28,11 +28,35 @@ flowchart LR
 - SQL ranking, LAG, cumulative sums and a materialized view for driver-season aggregates.
 - Original analyses covered championship points, pit-stop duration and tyre compound usage.
 
+## Project visuals
+
+### Database models
+
+![OLTP model](images/oltp-model.png)
+
+![Data warehouse model](images/warehouse-model.jpg)
+
+### ETL transformations
+
+![Year dimension](images/etl-year.png)
+
+![Pit stops](images/etl-pit-stops.png)
+
+### Analytical results
+
+![SQL ranking](images/sql-rank.png)
+
+![Championship points](images/championship-points.png)
+
+![Pit-stop duration](images/pit-stop-duration.png)
+
+![Tyre compounds](images/tyre-compounds.png)
+
 ## Running the project
 
 Use Oracle Database, SQL Developer and Pentaho Data Integration with an Oracle JDBC driver. Review the SQL scripts before executing them in a dedicated schema. Configure your own database connection and obtain the required source data separately. Load dimensions before facts.
 
-This public portfolio edition excludes the original datasets, reports and screenshots pending review. It is not a standalone installer and has not been tested against a live database.
+This public portfolio edition excludes the original datasets and executable Pentaho reports. It is not a standalone installer and has not been tested against a live database.
 
 ## Sources
 
