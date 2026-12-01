@@ -10,6 +10,17 @@ F1DB (2015–2025) + OpenF1 (2023–2025) → Oracle OLTP → Pentaho ETL → Or
 
 Originalni projekat obuhvata 11 sezona, 233 trke, 14 izvornih tabela, 7 dimenzija i 5 tabela činjenica. Tabela činjenica krugova sadrži 77.373 zapisa.
 
+
+```mermaid
+flowchart LR
+ A[F1DB] --> C[Oracle OLTP]
+ B[OpenF1] --> C
+ C --> D[Pentaho ETL]
+ D --> E[Oracle DW]
+ E --> F[SQL analize]
+ E --> G[Pentaho izveštaji]
+```
+
 ## Implementacija
 
 - Oracle SQL skripte za izvorne tabele, dimenziono modelovanje i analitičke upite.
